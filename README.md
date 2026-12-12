@@ -22,6 +22,14 @@ python -m pip install -r requirements.txt
 python modelo.py
 jupyter execute cuaderno.ipynb
 ```
+### Ejecución del cuaderno en Windows
+
+Después de instalar las dependencias, ejecuta el cuaderno en PowerShell con UTF-8 habilitado.
+
+```powershell
+$env:PYTHONUTF8 = "1"
+.\.venv\Scripts\jupyter-execute.exe cuaderno.ipynb
+```
 
 El modelo utiliza HiGHS a través del paquete `highspy` y regenera los dos CSV en `resultados/`. El comando `jupyter execute` verifica la ejecución de todo el cuaderno. El costo óptimo esperado es **17.769.500 CLP**. Si prefieres revisar sus celdas en una interfaz de Jupyter, abre `cuaderno.ipynb` con el entorno virtual como kernel.
 
