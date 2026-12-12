@@ -1,0 +1,11 @@
+nodo;descripcion;flujo_exogeno_MWh;tipo
+G1;Parque solar Atacama (costo variable nulo);120;generador
+G2;Parque eólico Taltal (costo variable nulo);90;generador
+G3;Central de ciclo combinado a GNL;260;generador
+G4;Central diésel de respaldo;150;generador
+N1;Barra de inyección norte;0;barra de transito
+N2;Barra de inyección centro;0;barra de transito
+B1;Demanda minera norte;-180;demanda
+B2;Demanda urbana centro;-140;demanda
+B3;Demanda industrial sur;-95;demanda
+B4;Demanda urbana sur;-60;demanda
