@@ -1,0 +1,11 @@
+nodo;tipo;dual_balance_CLP_por_MWh;precio_demanda_CLP_por_MWh
+G1;generador;-0.0;
+G2;generador;-0.0;
+G3;generador;-0.0;
+G4;generador;-0.0;
+N1;barra de transito;-145900.0;
+N2;barra de transito;-148000.0;
+B1;demanda;-147100.0;147100.0
+B2;demanda;-149400.0;149400.0
+B3;demanda;-149900.0;149900.0
+B4;demanda;-150600.0;150600.0
